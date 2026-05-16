@@ -1,0 +1,9 @@
+I have access to a NetBrain instance and want to validate this MCP server POC against it. Review CLAUDE.md, docs/plan.md, docs/todo.md, and docs/lessons.md to get up to speed on the project -- it's a 10-tool MCP server wrapping NetBrain's REST API built with FastMCP 3.x.
+
+I need to:
+1. Configure my .env with real NetBrain credentials
+2. Validate the auth flow (login, set domain, token refresh) against the live API
+3. Test each tool against real data and fix any endpoint path or response schema mismatches
+4. Get a working demo where I can ask natural language questions about network devices, topology, paths, and diagnostics
+
+Start by helping me set up .env, then we'll test tools one at a time starting with search_devices and get_devices.
